@@ -108,10 +108,10 @@ function App() {
       <canvas ref={canvasRef} className="fireworks"></canvas>
 
       <audio ref={audioRef} loop>
-        <source src="/clip1.mp3" type="audio/mpeg" />
+        <source src="/birthday.mp3" type="audio/mpeg" />
       </audio>
       <audio ref={shayariAudioRef} loop>
-        <source src="/clip.mp3" type="audio/mpeg" />
+        <source src="/deewane.mp3" type="audio/mpeg" />
       </audio>
 
       {!entered && currentPage === "home" && (
