@@ -12,14 +12,15 @@ function App() {
   const canvasRef = useRef(null);
 
   const photos = [1, 2, 3, 4]; // replace with your images
+  const photosLength = photos.length; // For ESLint-safe dependency
 
   /* Auto Slide */
   useEffect(() => {
     const interval = setInterval(() => {
-      setSlide((prev) => (prev + 1) % photos.length);
+      setSlide((prev) => (prev + 1) % photosLength);
     }, 3000);
     return () => clearInterval(interval);
-  }, []);
+  }, [photosLength]);
 
   /* Canvas resize */
   useEffect(() => {
